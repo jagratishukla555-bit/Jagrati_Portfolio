@@ -1,0 +1,21 @@
+/* ---- Reset ---- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---- Theme variables ---- */
+:root {
+  --color-bg: antiquewhite;
+  --color-accent: #4f46e5;
+  --color-text: #1f2937;
+  --color-text-muted: #6b7280;
+  --font-main: 'Inter', 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: var(--color-bg);
+  font-family: var(--font-main);
+  color: var(--color-text);
+}
